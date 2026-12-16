@@ -1,8 +1,8 @@
 ## Hi there 👋 My name is Nikita.
 
-I’m working on myself by developing my programming skills.
+I’m working on myself by developing new skills.
 
-I’m currently learning Python and Web design.
+I’m currently learning AI and working with GIS in the marketing field.
 
 <!--
 **NikitaALSI/NikitaALSI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
